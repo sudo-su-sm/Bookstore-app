@@ -197,8 +197,8 @@ kubectl apply -f secret-mongo.yml
 kubectl apply -f configmap.yml
 kubectl apply -f headless-svc.yml
 kubectl apply -f mongo-service.yml
-kubectl apply -f mongo-deployment.yml
-kubectl apply -f backend-statefullset.yml
+kubectl apply -f mongo-statefullset.yml
+kubectl apply -f backend-deployment.yml
 kubectl apply -f backend-service.yml
 kubectl apply -f frontend-deployment.yml
 kubectl apply -f frontend-service.yml
